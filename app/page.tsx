@@ -12,7 +12,7 @@ export default function LandingPage() {
           <div className="flex justify-between items-center h-16">
             <div className="flex items-center gap-2">
               <div className="relative">
-                <Shield className="h-8 w-8 text-primary animate-pulse-glow" />
+                <Shield className="h-8 w-8 text-primary animate-pulse-glow rounded-lg" />
                 <div className="absolute inset-0 h-8 w-8 text-primary/20 animate-ping"></div>
               </div>
               <span className="text-2xl font-bold bg-gradient-to-r from-primary to-secondary bg-clip-text text-transparent">
