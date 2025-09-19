@@ -186,7 +186,7 @@ export default function AnalyticsPage() {
                     borderWidth: 2,
                     tension: 0.4,
                   },
-                ],
+                ] as any, // Cast to any to allow mixed chart types
               }}
               options={{
                 ...commonOptions,
